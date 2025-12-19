@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>IITJ Mess Menu</title>
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background: #f4f6f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+    .menu-container {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      max-width: 800px;
+      width: 100%;
+      padding: 20px;
+    }
+    .meal-card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .meal-card h3 {
+      margin-bottom: 10px;
+      color: #0078d7;
+    }
+    .meal-card ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .meal-card li {
+      font-size: 16px;
+      margin: 4px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="menu-container" id="menuBox">Loading menu...</div>
+  <script src="app.js"></script>
+</body>
+</html>
